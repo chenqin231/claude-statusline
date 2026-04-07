@@ -7,6 +7,9 @@ Model: Opus 4.6 | Ctx: 12% | Cost: $0.19 | Git: ● master | CWD: ~/myproject
 Session: a1b2c3d4 | Rate: 5h:8% 7d:2% | Ver: 1.0.71
 ```
 
+<img width="1235" height="439" alt="image" src="https://github.com/user-attachments/assets/148d3ca2-2cc2-4ac8-87e4-68cf8f5a86a3" />
+
+
 Each field has its own color from a rainbow palette (256-color ANSI), making it easy to scan at a glance.
 
 ## Features
