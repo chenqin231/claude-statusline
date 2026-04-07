@@ -106,6 +106,32 @@ BLUE=33  PURPLE=141 MAGENTA=201 PINK=213
 
 Full palette: run `for i in {0..255}; do printf "\033[38;5;${i}m%3d " $i; done`
 
+## See also
+
+### ccstatusline
+
+[ccstatusline](https://github.com/sirmalloc/ccstatusline) is a feature-rich Node.js status line for Claude Code built with React (ink). If you prefer a Node.js-based solution with a TUI configuration interface, check it out:
+
+```bash
+npm install -g ccstatusline
+```
+
+Then set in `~/.claude/settings.json`:
+
+```json
+{
+  "statusLine": {
+    "type": "command",
+    "command": "ccstatusline",
+    "padding": 0
+  }
+}
+```
+
+## Acknowledgments
+
+Inspired by [ccstatusline](https://github.com/sirmalloc/ccstatusline) by [@sirmalloc](https://github.com/sirmalloc).
+
 ## License
 
 MIT
